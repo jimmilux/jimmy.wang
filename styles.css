@@ -421,7 +421,7 @@ dialog::backdrop { background:rgba(0,0,0,.7); backdrop-filter:blur(8px); }
 }
 
 @media (max-width: 680px) {
-  .topbar { height:64px;padding:0 18px;grid-template-columns:1fr 1fr; }.topbar nav{display:none}.contact-link{font-size:0}.contact-link span{font-size:17px;border:1px solid currentColor;border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+  .topbar { height:64px;padding:0 14px;grid-template-columns:auto 1fr auto;column-gap:10px;mix-blend-mode:normal;background:#101411; }.topbar nav{justify-self:center;gap:clamp(10px,3.5vw,22px);font-size:11px;white-space:nowrap}.topbar nav a{padding:14px 0}.contact-link{font-size:0}.contact-link span{font-size:17px;border:1px solid currentColor;border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
   .hero { padding-top:118px;padding-bottom:20px; }h1{font-size:clamp(38px,11vw,72px);line-height:.9}.hero-deck{margin-top:28px;font-size:17px}.hero-actions{align-items:flex-start;flex-direction:column;gap:16px;margin-top:32px}.hero-actions .button{width:100%}
   .hero-foot{margin-top:55px;display:block}.hero-foot span{display:none}
   .section-heading{gap:22px}.section-heading h2,.work-footer h2,.dialog-inner h2{font-size:clamp(40px,12vw,58px)}

@@ -58,10 +58,7 @@ window.caseStudyContent = {
           <div><strong>35.1%</strong><span>Heading visibility<br />above 19% average</span></div>
           <div><strong>4.9%</strong><span>CTA visibility<br />above 2.4% average</span></div>
         </div>
-        <div class="study-media-grid study-media-grid-tall">
-          ${studyImage("assets/portfolio/typus-aoi-original.jpg", "Areas of Interest analysis for the original Typus page", "Heatmap and Areas of Interest")}
-          ${studyImage("assets/portfolio/typus-contrast-original.jpg", "Contrast map of the original Typus Finance interface", "Original contrast map")}
-        </div>
+        ${studyImage("assets/portfolio/typus-aoi-original.jpg", "Areas of Interest analysis for the original Typus page", "Heatmap and Areas of Interest")}
         <div class="study-columns study-columns-compact">
           <div><h4>Key findings</h4><ul><li>14–15% attention values appeared across both critical and non-critical elements.</li><li>Functional modules and navigation had insufficient contrast.</li></ul></div>
           <div><h4>Opportunities</h4><ul><li>Raise primary actions toward 16–18% target visibility.</li><li>Create clearer separation between trading modules and supporting information.</li></ul></div>
@@ -85,10 +82,7 @@ window.caseStudyContent = {
         ${studyImage("assets/portfolio/typus-lofi.jpg", "Low-fidelity Typus Finance interface mockup", "Lo-fi mockup establishing the product structure and gamification areas")}
         <h4 class="study-subtitle">Heatmap validation</h4>
         <p>Testing on the redesign showed attention concentrating more clearly around the key metrics, trading modules, and primary CTA.</p>
-        <div class="study-media-grid study-media-grid-tall">
-          ${studyImage("assets/portfolio/typus-aoi-redesign.jpg", "Heatmap showing attention flow on the redesigned Typus interface", "Redesigned Areas of Interest")}
-          ${studyImage("assets/portfolio/typus-contrast-grid.jpg", "Engagement intensity grid for the redesigned Typus interface", "Redesigned contrast map")}
-        </div>
+        ${studyImage("assets/portfolio/typus-aoi-redesign.jpg", "Heatmap showing attention flow on the redesigned Typus interface", "Redesigned Areas of Interest")}
         <div class="study-metrics">
           <div><strong>14%</strong><span>Text visibility<br />above 11% average</span></div>
           <div><strong>11.4%</strong><span>Subheading visibility<br />above 10% average</span></div>
