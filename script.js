@@ -21,7 +21,7 @@ const systemContent = {
 
 const cases = {
   typus: {
-    index: "Project 01 — Product design",
+    index: "Project 02 — Product design",
     title: "A two-week redesign that drove 80% more CTA clicks.",
     summary: "The existing landing page was rich in information but failed to guide users toward action. I used attention evidence to turn a dense feature story into a clearer conversion journey.",
     context: "A Web3 landing page with short sessions, low CTA engagement, an unclear visual hierarchy, and limited brand credibility.",
@@ -30,7 +30,7 @@ const cases = {
     quote: "Visual hierarchy became the bridge between product value and user action.",
   },
   c88: {
-    index: "Project 02 — Gaming platform",
+    index: "Project 01 — Gaming platform",
     title: "A market shift required more than a visual refresh.",
     summary: "C88 expanded from a Vietnam-focused sportsbook into a casino platform for the Philippines. I redesigned the product around slot discovery, localized trust, and higher-converting promotion paths.",
     context: "The existing identity and navigation reflected sports betting, while the new market favored slots and casino content. Large banners and horizontal category browsing also hurt discovery.",
