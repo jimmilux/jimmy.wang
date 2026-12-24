@@ -240,38 +240,103 @@ window.caseStudyContent = {
     `,
   },
 
-  "slot-games": {
+  "game-cards": {
     body: `
-      ${studyVideo("assets/portfolio/slot-games-showcase.mp4", "Slot game design showcase")}
+      ${studyImage("assets/game-cards-cover.webp", "Abstract illustration of a ticket flowing into three portrait game cards labeled EN, ZH-CN and ZH-TW", "From a provider ticket to cards in three languages — an illustration of the workflow, not production artwork.")}
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
-        <h3>Pushing the boundaries of a product designer’s role.</h3>
-        <p>This collection covers slot-game designs across multiple themes and new gameplay concepts. The work expanded beyond UI delivery into UX, visual direction, animation, and sound-effect design.</p>
+        <h3>From a hand-crafted task to a documented, AI-assisted system.</h3>
+        <p>I turned multilingual game card production from a hand-crafted task into a documented, AI-assisted system with human review. In the two documented batches, it produced cards for 160 games in three languages.</p>
         <div class="study-columns">
-          <div><h4>Challenge</h4><p>Create engaging and innovative slot games that stand out in a crowded market while balancing visual appeal with mechanics that encourage retention.</p></div>
-          <div><h4>Solution</h4><p>Build immersive theme-based games with distinctive concepts and a consistent interface, preserving familiarity while making each title memorable.</p></div>
+          <div><h4>My role</h4><p>I defined the problem, set the quality rules, made the trade-off calls and designed the review process.</p></div>
+          <div><h4>Timeline and tools</h4><p>December 2026. Tools: Claude, Figma, Magnific, Jira, Google Drive.</p></div>
         </div>
       </section>
 
       <section class="study-section">
-        <p class="study-eyebrow">02 / Selected game designs</p>
-        <div class="study-gallery study-gallery-two">
-          ${studyImage("assets/slot-games.jpg", "Lucky 777 slot machine game interface", "Lucky 777")}
-          ${studyImage("assets/portfolio/slot-games-02.jpg", "Themed slot game interface design", "Theme and interface exploration")}
-          ${studyImage("assets/portfolio/slot-games-03.jpg", "Slot game interface with custom visual theme", "Gameplay and visual-system design")}
-          ${studyImage("assets/portfolio/slot-games-04.jpg", "Slot machine game experience design", "Final themed slot-game experience")}
-        </div>
+        <p class="study-eyebrow">02 / The problem</p>
+        <h3>Repetitive, but not trivial.</h3>
+        <p>Every new game provider brings a batch of 303×404 cards, often more than 50 games, each in English, Simplified Chinese and Traditional Chinese. Each batch means reading a ticket, matching a game list to source art, removing baked-in logos, laying out titles and checking the result.</p>
+        <p>The work is repetitive, but it is not trivial. Quality depends on many small judgments that usually live in one designer’s head.</p>
+        <p>The goal I set: <strong>any designer in the organization should be able to produce the same output.</strong></p>
       </section>
 
-      <section class="study-section study-impact">
-        <p class="study-eyebrow">03 / Results and learning</p>
-        <p>The themed designs attracted player interest and supported retention by creating more memorable game experiences. Consistent interaction patterns made varied visual themes easier to understand and use.</p>
-        <div class="study-card-grid study-card-grid-three">
-          <article><span>01</span><h4>Player psychology</h4><p>Engaging slot design depends on understanding motivation, anticipation, and reward.</p></article>
-          <article><span>02</span><h4>Timing matters</h4><p>Visual design and animation timing work together to create an immersive experience.</p></article>
-          <article><span>03</span><h4>Responsible play</h4><p>Entertainment and responsible-gaming principles must remain balanced for sustainable success.</p></article>
-        </div>
+      <section class="study-section">
+        <p class="study-eyebrow">03 / Key decisions</p>
+        <h3>Where people stay in the loop.</h3>
+        <p>I automated execution and kept accountability with people.</p>
+        <div class="study-table-wrap"><table class="study-table">
+          <thead><tr><th>Stage</th><th>AI does</th><th>People decide</th></tr></thead>
+          <tbody>
+            <tr><td>Intake</td><td>Reads open tickets, sorted by due date</td><td>Which work gets requested</td></tr>
+            <tr><td>Assets</td><td>Matches art to the game list, flags gaps</td><td>How to resolve gaps not covered by a rule</td></tr>
+            <tr><td>Artwork</td><td>Removes logos and rebuilds backgrounds</td><td>Whether regenerated art is acceptable</td></tr>
+            <tr><td>Layout</td><td>Builds cards from the shared Figma component</td><td>The design rules it follows</td></tr>
+            <tr><td>Delivery</td><td>Self-checks and writes an issue list</td><td>Approval and export</td></tr>
+          </tbody>
+        </table></div>
+        <h4 class="study-sub">Taste, written as rules</h4>
+        <p>Consistency came from turning judgment calls into testable rules:</p>
+        <ul>
+          <li>Titles wrap before they shrink, with a 24px floor and four lines at most.</li>
+          <li>English words never break. A Chinese line never holds a single character.</li>
+          <li>The bottom gradient comes from the art itself: the average color of the lower area, darkened.</li>
+          <li>Cards are built only from the shared component, never drawn by hand.</li>
+        </ul>
+        <h4 class="study-sub">Flag or continue</h4>
+        <p>Stopping at every gap would stall a batch. If only an older version of an asset exists, the system uses it as a labeled stand-in. If no asset exists, it skips the game and reports it. It never guesses.</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">04 / Governance and risk</p>
+        <h3>Guardrails that keep accountability with people.</h3>
+        <ul>
+          <li><strong>Altered artwork:</strong> AI-regenerated art is declared in the issue list for a reviewer to approve.</li>
+          <li><strong>Other people’s work:</strong> existing cards are never overwritten, deleted or duplicated.</li>
+          <li><strong>Speaking for someone:</strong> ticket comments are shown to the operator before they are sent. Ticket status stays in human hands.</li>
+          <li><strong>Access:</strong> tool connections and an approved list of network domains are set up by an admin. Passwords are kept out of the documentation.</li>
+          <li><strong>Cost:</strong> image credits are shared across the organization, so each finished ticket reports the remaining balance.</li>
+        </ul>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">05 / What broke and what changed</p>
+        <h3>Every failure became a rule.</h3>
+        <div class="study-table-wrap"><table class="study-table">
+          <thead><tr><th>What happened</th><th>What changed</th></tr></thead>
+          <tbody>
+            <tr><td>Source art arrived with logos baked in</td><td>Added an AI logo-removal step, keeping the version closest to the original</td></tr>
+            <tr><td>One ticket listed 109 games, but only 107 could be produced</td><td>Count mismatches are now reported to the ticket’s assignee and reporter</td></tr>
+            <tr><td>Some titles left one Chinese character on a line</td><td>Added manual line-break and type-size rules</td></tr>
+            <tr><td>A banner’s main visual had to be redone twice</td><td>No banner starts until the art direction is described and confirmed</td></tr>
+            <tr><td>Some generations were blocked by content checks or stalled</td><td>Added one retry with an adjusted prompt, then escalation</td></tr>
+          </tbody>
+        </table></div>
+        <p>The banner rework taught me the most. The bottleneck was not production speed but an unclear brief.</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">06 / Scaling to the team</p>
+        <h3>From a personal shortcut to a team capability.</h3>
+        <p>A workflow that only its author can run is a personal shortcut. To make it a team capability, I had it documented as:</p>
+        <ul>
+          <li>An operating manual covering access, setup, production rules, review and troubleshooting.</li>
+          <li>Reusable Claude skills for cards and banners, designed to be shared across the organization.</li>
+        </ul>
+        <p>The same structure then extended to provider banners at 1300×738, with its own rules for briefs, layers and typography.</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">07 / Results</p>
+        <h3>Two documented batches, 160 games.</h3>
+        <div class="study-table-wrap"><table class="study-table">
+          <thead><tr><th>Batch</th><th>Output</th><th>Exceptions surfaced</th></tr></thead>
+          <tbody>
+            <tr><td>Provider A</td><td>107 games, 321 cards, plus banners in 8 languages</td><td>2 missing assets, 4 stand-ins, AI-redrawn art for approval</td></tr>
+            <tr><td>Provider B</td><td>53 games in 3 languages</td><td>Logos on all source art, a second pass to replace stand-ins</td></tr>
+          </tbody>
+        </table></div>
       </section>
     `,
   },

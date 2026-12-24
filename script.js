@@ -38,14 +38,14 @@ const cases = {
     evidence: "The redesigned experience increased sign-ups by 53% and click-through rate by 48%, while improving navigation satisfaction and brand alignment.",
     quote: "The strongest redesigns respond to market behavior, not just interface trends.",
   },
-  "slot-games": {
-    index: "Project 03 — Game design",
-    title: "Product design across the complete game experience.",
-    summary: "A collection of themed slot games that expanded my role beyond interface design into game concepts, animation, sound, and the details that shape player rhythm.",
-    context: "The online gaming market needed memorable slot experiences that balanced familiar mechanics, distinctive themes, and consistent usability.",
-    move: "Designed the UI and UX, built visual themes, shaped animation timing, and supported sound effects so every layer reinforced the same gameplay experience.",
-    evidence: "End-to-end ownership across UI, UX, visual, animation, and SFX design from 2014 to 2018.",
-    quote: "In game design, every visual and sound cue is part of the interaction model.",
+  "game-cards": {
+    index: "Project 03 — AI-assisted workflow",
+    title: "From Ticket to Multilingual Game Cards",
+    summary: "I turned multilingual game card production from a hand-crafted task into a documented, AI-assisted system with human review. In the two documented batches, it produced cards for 160 games in three languages.",
+    context: "Every new game provider brings a batch of 303×404 cards, often more than 50 games, each in English, Simplified Chinese and Traditional Chinese.",
+    move: "I automated execution and kept accountability with people. Consistency came from turning judgment calls into testable rules.",
+    evidence: "Two documented batches: 107 games with 321 cards plus banners in 8 languages, and 53 games in 3 languages.",
+    quote: "Any designer in the organization should be able to produce the same output.",
   },
   "visual-design": {
     index: "Project 04 — Visual design",
