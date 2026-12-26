@@ -242,101 +242,123 @@ window.caseStudyContent = {
 
   "game-cards": {
     body: `
-      ${studyImage("assets/game-cards-cover.webp", "Abstract illustration of a ticket flowing into three portrait game cards labeled EN, ZH-CN and ZH-TW", "From a provider ticket to cards in three languages — an illustration of the workflow, not production artwork.")}
+      ${studyImage("assets/game-cards-cover.webp", "Abstract illustration of a ticket flowing into three portrait game cards labeled EN, ZH-CN and ZH-TW", "An illustration of the workflow, not production artwork.")}
 
       <section class="study-section">
-        <p class="study-eyebrow">01 / Overview</p>
-        <h3>From a hand-crafted task to a documented, AI-assisted system.</h3>
-        <p>I turned multilingual game card production from a hand-crafted task into a documented, AI-assisted system with human review. In the two documented batches, it produced cards for 160 games in three languages.</p>
+        <p class="study-eyebrow">Overview</p>
+        <h3>Turning a production task into a design capability.</h3>
+        <p>Every new game provider brings another wave of multilingual artwork. I treated this as an operating problem, not a production one: how does a design organization absorb that demand without its quality depending on one person?</p>
+        <p>My answer was a system with written standards, AI-assisted execution and clear human accountability. This case follows one 82-game run: what the system delivered, where it failed, and what that means for scaling it.</p>
+        <div class="study-table-wrap"><table class="study-table">
+          <thead><tr><th>Direction</th><th>Systems</th><th>People</th></tr></thead>
+          <tbody><tr><td>Make quality a property of the process, not of an individual.</td><td>Shared components, testable rules, an operating manual and reusable AI skills.</td><td>AI executes. People own intent, exceptions and approval.</td></tr></tbody>
+        </table></div>
+        <blockquote>Speed is only an advantage if the organization can trust what comes out.</blockquote>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">At a glance</p>
+        <h3>One 82-game run.</h3>
+        <div class="study-metrics">
+          <div><strong>82</strong><span>games, 246 cards in English, Simplified Chinese and Traditional Chinese</span></div>
+          <div><strong>6 min 22 s</strong><span>to generate the artwork</span></div>
+          <div><strong>~40 min</strong><span>end to end (estimate)</span></div>
+          <div><strong>1</strong><span>title built with the wrong art, which exposed a gap in how we check</span></div>
+        </div>
+        <p>That fix and reviewer approval are still open.</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">01 / The leadership question</p>
+        <h3>The bottleneck was never only production.</h3>
+        <p>Card production looks like execution work. Underneath, it is full of judgment: what to do when an asset is missing, how far AI may redraw a client’s art, when a title should wrap or shrink. When those calls live in one designer’s head, the team cannot scale, hand over or audit them.</p>
+        <p>I set one bar for success: <strong>any designer in the organization should be able to produce the same output.</strong></p>
         <div class="study-columns">
           <div><h4>My role</h4><p>I defined the problem, set the quality rules, made the trade-off calls and designed the review process.</p></div>
-          <div><h4>Timeline and tools</h4><p>December 2026. Tools: Claude, Figma, Magnific, Jira, Google Drive.</p></div>
+          <div><h4>Timeline and tools</h4><p>December 2026. Claude, Figma, Magnific, Jira, Google Drive.</p></div>
         </div>
       </section>
 
       <section class="study-section">
-        <p class="study-eyebrow">02 / The problem</p>
-        <h3>Repetitive, but not trivial.</h3>
-        <p>Every new game provider brings a batch of 303×404 cards, often more than 50 games, each in English, Simplified Chinese and Traditional Chinese. Each batch means reading a ticket, matching a game list to source art, removing baked-in logos, laying out titles and checking the result.</p>
-        <p>The work is repetitive, but it is not trivial. Quality depends on many small judgments that usually live in one designer’s head.</p>
-        <p>The goal I set: <strong>any designer in the organization should be able to produce the same output.</strong></p>
-      </section>
-
-      <section class="study-section">
-        <p class="study-eyebrow">03 / Key decisions</p>
-        <h3>Where people stay in the loop.</h3>
-        <p>I automated execution and kept accountability with people.</p>
+        <p class="study-eyebrow">02 / The operating model</p>
+        <h3>Automate execution. Keep accountability human.</h3>
         <div class="study-table-wrap"><table class="study-table">
-          <thead><tr><th>Stage</th><th>AI does</th><th>People decide</th></tr></thead>
+          <thead><tr><th>Stage</th><th>AI does</th><th>People own</th></tr></thead>
           <tbody>
-            <tr><td>Intake</td><td>Reads open tickets, sorted by due date</td><td>Which work gets requested</td></tr>
-            <tr><td>Assets</td><td>Matches art to the game list, flags gaps</td><td>How to resolve gaps not covered by a rule</td></tr>
-            <tr><td>Artwork</td><td>Removes logos and rebuilds backgrounds</td><td>Whether regenerated art is acceptable</td></tr>
-            <tr><td>Layout</td><td>Builds cards from the shared Figma component</td><td>The design rules it follows</td></tr>
-            <tr><td>Delivery</td><td>Self-checks and writes an issue list</td><td>Approval and export</td></tr>
+            <tr><td>Intake</td><td>Reads the ticket and game list</td><td>Priority: what gets made</td></tr>
+            <tr><td>Assets</td><td>Matches art to the list, flags gaps</td><td>Calls no rule covers</td></tr>
+            <tr><td>Artwork</td><td>Removes titles, rebuilds backgrounds</td><td>Brand and art integrity</td></tr>
+            <tr><td>Layout</td><td>Builds from the shared component</td><td>The design standard</td></tr>
+            <tr><td>Delivery</td><td>Self-checks, lists exceptions</td><td>Approval and release</td></tr>
           </tbody>
         </table></div>
-        <h4 class="study-sub">Taste, written as rules</h4>
-        <p>Consistency came from turning judgment calls into testable rules:</p>
+        <p>Three principles hold it together:</p>
         <ul>
-          <li>Titles wrap before they shrink, with a 24px floor and four lines at most.</li>
-          <li>English words never break. A Chinese line never holds a single character.</li>
-          <li>The bottom gradient comes from the art itself: the average color of the lower area, darkened.</li>
-          <li>Cards are built only from the shared component, never drawn by hand.</li>
-        </ul>
-        <h4 class="study-sub">Flag or continue</h4>
-        <p>Stopping at every gap would stall a batch. If only an older version of an asset exists, the system uses it as a labeled stand-in. If no asset exists, it skips the game and reports it. It never guesses.</p>
-      </section>
-
-      <section class="study-section">
-        <p class="study-eyebrow">04 / Governance and risk</p>
-        <h3>Guardrails that keep accountability with people.</h3>
-        <ul>
-          <li><strong>Altered artwork:</strong> AI-regenerated art is declared in the issue list for a reviewer to approve.</li>
-          <li><strong>Other people’s work:</strong> existing cards are never overwritten, deleted or duplicated.</li>
-          <li><strong>Speaking for someone:</strong> ticket comments are shown to the operator before they are sent. Ticket status stays in human hands.</li>
-          <li><strong>Access:</strong> tool connections and an approved list of network domains are set up by an admin. Passwords are kept out of the documentation.</li>
-          <li><strong>Cost:</strong> image credits are shared across the organization, so each finished ticket reports the remaining balance.</li>
+          <li><strong>Write taste down.</strong> A rule a team can test beats a preference only one person can apply. Titles stop at a 24px floor and four lines; a Chinese line never holds a single character.</li>
+          <li><strong>Flag, don’t guess.</strong> Stand-ins and AI-redrawn art are declared, so reviewers know where to look.</li>
+          <li><strong>Protect what already exists.</strong> Existing work is never overwritten, and ticket status stays in human hands.</li>
         </ul>
       </section>
 
       <section class="study-section">
-        <p class="study-eyebrow">05 / What broke and what changed</p>
-        <h3>Every failure became a rule.</h3>
-        <div class="study-table-wrap"><table class="study-table">
-          <thead><tr><th>What happened</th><th>What changed</th></tr></thead>
-          <tbody>
-            <tr><td>Source art arrived with logos baked in</td><td>Added an AI logo-removal step, keeping the version closest to the original</td></tr>
-            <tr><td>One ticket listed 109 games, but only 107 could be produced</td><td>Count mismatches are now reported to the ticket’s assignee and reporter</td></tr>
-            <tr><td>Some titles left one Chinese character on a line</td><td>Added manual line-break and type-size rules</td></tr>
-            <tr><td>A banner’s main visual had to be redone twice</td><td>No banner starts until the art direction is described and confirmed</td></tr>
-            <tr><td>Some generations were blocked by content checks or stalled</td><td>Added one retry with an adjusted prompt, then escalation</td></tr>
-          </tbody>
-        </table></div>
-        <p>The banner rework taught me the most. The bottleneck was not production speed but an unclear brief.</p>
+        <p class="study-eyebrow">03 / What the system produced</p>
+        <h3>Before and after.</h3>
+        <p>This run re-produced an already approved ticket on a new page, leaving the original work untouched. Each set reads left to right: source art, AI-cleaned art, finished card.</p>
+        ${studyImage("assets/game-cards/alien.webp", "Source art, cleaned art and finished card: the character is kept and the title area becomes background", "The character and composition carry over. The title area becomes extended background.")}
+        ${studyImage("assets/game-cards/riches.webp", "Source art, cleaned art and finished card: coins and treasure generated in the lower half", "The lower half, hidden by the title, is rebuilt with coins and treasure.")}
+        ${studyImage("assets/game-cards/jewels.webp", "Source art, cleaned art and finished card: body, plants and path generated", "Here the model invents a body, foliage and a path. This is new artwork, so it needs a reviewer’s approval.")}
       </section>
 
       <section class="study-section">
-        <p class="study-eyebrow">06 / Scaling to the team</p>
-        <h3>From a personal shortcut to a team capability.</h3>
-        <p>A workflow that only its author can run is a personal shortcut. To make it a team capability, I had it documented as:</p>
+        <p class="study-eyebrow">04 / Where the time goes</p>
+        <h3>Generation is the smallest block.</h3>
+        <div class="study-table-wrap"><table class="study-table">
+          <thead><tr><th>Stage</th><th>Time</th><th>Share</th></tr></thead>
+          <tbody>
+            <tr><td>Intake and source assets</td><td>about 16 min</td><td>about 41%</td></tr>
+            <tr><td>Image generation, including retries</td><td>6 min 22 s</td><td>about 16%</td></tr>
+            <tr><td>Build and self-check</td><td>about 17 min</td><td>about 43%</td></tr>
+            <tr><td><strong>Total</strong></td><td><strong>about 40 min</strong></td><td><strong>100%</strong></td></tr>
+          </tbody>
+        </table></div>
+        <p><strong>The implication for investment:</strong> generation is already the smallest block. The larger gains are likely in the work around it: asset access, intake and verification. A faster model alone would not change much.</p>
+        <p class="study-note">Generation time comes from file timestamps. The total is an estimate that includes waiting for network access. Banner work is excluded. There is no timed manual baseline, so I make no savings claim.</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">05 / The failure that mattered</p>
+        <h3>The self-check passed the wrong art.</h3>
+        <p>A retry picked up another game’s source image. Three cards, one per language, carried the wrong art. The self-check passed them.</p>
+        ${studyImage("assets/game-cards/wrong-art.webp", "Source art of the affected title, its card with the wrong art, and the card the art belongs to", "Left to right: the correct source art, the card as built, and the game the art actually belongs to.")}
+        <p>The root cause was in the system, not just in one step. We checked craft (leftover logos, line breaks) but not identity (is this the right game?). When output is produced in minutes, <strong>verification has to be designed as deliberately as production.</strong></p>
+        <p>The controls I am adding:</p>
+        <div class="study-table-wrap"><table class="study-table">
+          <thead><tr><th>Gap</th><th>Control</th></tr></thead>
+          <tbody>
+            <tr><td>Source ID entered by hand on retry</td><td>Look it up from the file number</td></tr>
+            <tr><td>Self-check never compared with the source</td><td>Side-by-side review of every card</td></tr>
+          </tbody>
+        </table></div>
+        <p>Smaller exceptions were surfaced for review: one title blocked by content checks (composited stand-in), 35 bordered source images (cropped) and a font weight that would not load (Bold used).</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">06 / From workflow to capability</p>
+        <h3>A workflow only its author can run is a personal shortcut.</h3>
+        <p>I had it documented as an operating manual (access, setup, production rules, review, troubleshooting) and reusable Claude skills for cards and banners.</p>
+      </section>
+
+      <section class="study-section">
+        <p class="study-eyebrow">07 / What I would do next</p>
+        <h3>Adoption and measurement make it real.</h3>
+        <p>Documentation makes a capability possible. Adoption and measurement make it real.</p>
         <ul>
-          <li>An operating manual covering access, setup, production rules, review and troubleshooting.</li>
-          <li>Reusable Claude skills for cards and banners, designed to be shared across the organization.</li>
+          <li><strong>Prove transfer.</strong> Have a designer who did not build it run a batch from the manual alone.</li>
+          <li><strong>Set a scorecard.</strong> Lead time per batch, first-pass approval rate, errors caught before and after review, cost per title.</li>
+          <li><strong>Time a manual baseline,</strong> so return on investment rests on evidence.</li>
+          <li><strong>Name an owner</strong> for the rules, so each failure updates the standard.</li>
+          <li><strong>Set the boundary for AI-altered art</strong> with the business, including who can approve it.</li>
         </ul>
-        <p>The same structure then extended to provider banners at 1300×738, with its own rules for briefs, layers and typography.</p>
-      </section>
-
-      <section class="study-section">
-        <p class="study-eyebrow">07 / Results</p>
-        <h3>Two documented batches, 160 games.</h3>
-        <div class="study-table-wrap"><table class="study-table">
-          <thead><tr><th>Batch</th><th>Output</th><th>Exceptions surfaced</th></tr></thead>
-          <tbody>
-            <tr><td>Provider A</td><td>107 games, 321 cards, plus banners in 8 languages</td><td>2 missing assets, 4 stand-ins, AI-redrawn art for approval</td></tr>
-            <tr><td>Provider B</td><td>53 games in 3 languages</td><td>Logos on all source art, a second pass to replace stand-ins</td></tr>
-          </tbody>
-        </table></div>
       </section>
     `,
   },
