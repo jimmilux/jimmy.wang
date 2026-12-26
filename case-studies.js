@@ -242,7 +242,7 @@ window.caseStudyContent = {
 
   "game-cards": {
     body: `
-      ${studyImage("assets/game-cards-cover.webp", "Abstract illustration of a ticket flowing into three portrait game cards labeled EN, ZH-CN and ZH-TW", "An illustration of the workflow, not production artwork.")}
+      ${studyImage("assets/game-cards-cover.webp", "A ticket feeding three games through the pipeline: source art, AI-cleaned art and finished game cards", "One ticket, three games: source art, AI-cleaned art, finished card.")}
 
       <section class="study-section">
         <p class="study-eyebrow">Overview</p>
