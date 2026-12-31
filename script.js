@@ -22,8 +22,8 @@ const systemContent = {
 const cases = {
   typus: {
     index: "Project 03 — Product design",
-    title: "A two-week redesign that drove 80% more CTA clicks.",
-    summary: "The existing landing page was rich in information but failed to guide users toward action. I used attention evidence to turn a dense feature story into a clearer conversion journey.",
+    title: "Two weeks to a clearer landing page, and 80% more CTA clicks.",
+    summary: "The page had plenty of information and no clear path to action. I used attention data to turn a dense feature story into a journey that leads to one decision.",
     context: "A Web3 landing page with short sessions, low CTA engagement, an unclear visual hierarchy, and limited brand credibility.",
     move: "Analyzed heatmaps and contrast, clarified the information hierarchy, elevated trust signals, and connected the CTA language to the rocket concept.",
     evidence: "Delivered in two weeks. The redesigned landing page increased CTA clicks by 80% and improved engagement.",
@@ -31,8 +31,8 @@ const cases = {
   },
   c88: {
     index: "Project 02 — Gaming platform",
-    title: "A market shift required more than a visual refresh.",
-    summary: "C88 expanded from a Vietnam-focused sportsbook into a casino platform for the Philippines. I redesigned the product around slot discovery, localized trust, and higher-converting promotion paths.",
+    title: "A new market needed a new product, not a new coat of paint.",
+    summary: "C88 was moving from a Vietnam-focused sportsbook to a casino platform for the Philippines. I rebuilt the product around slot discovery, local trust and promotion paths that convert.",
     context: "The existing identity and navigation reflected sports betting, while the new market favored slots and casino content. Large banners and horizontal category browsing also hurt discovery.",
     move: "Repositioned the brand, redesigned navigation and game categorization, reduced promotional clutter, and created a consistent mobile-first platform experience.",
     evidence: "The redesigned experience increased sign-ups by 53% and click-through rate by 48%, while improving navigation satisfaction and brand alignment.",
@@ -40,8 +40,8 @@ const cases = {
   },
   "game-cards": {
     index: "Project 01 — Design operations at scale",
-    title: "Turning a Production Task into a Design Capability",
-    summary: "Every new game provider brings another wave of multilingual artwork. I treated this as an operating problem, not a production one: how does a design organization absorb that demand without its quality depending on one person?",
+    title: "Making card production something any designer on the team can run.",
+    summary: "Every new game provider brings another wave of multilingual artwork. I treated it as an operating problem: how does a design organization absorb that demand without quality depending on one person?",
     context: "One 82-game run: 246 cards in English, Simplified Chinese and Traditional Chinese, generated in 6 min 22 s and about 40 minutes end to end (estimate).",
     move: "A system with written standards, AI-assisted execution and clear human accountability. AI executes. People own intent, exceptions and approval.",
     evidence: "One title's cards were built with the wrong art and the self-check passed them. That exposed a gap in how we verify; the fix and reviewer approval are still open.",
@@ -49,8 +49,8 @@ const cases = {
   },
   "visual-design": {
     index: "Project 04 — Visual design",
-    title: "Campaign craft designed for attention and adaptation.",
-    summary: "A collection of promotional work created for digital campaigns, combining art direction, image retouching, brand consistency, and channel-specific execution.",
+    title: "Campaign craft that holds up when it is adapted.",
+    summary: "Promotional work for digital campaigns: art direction, retouching, brand consistency and channel-specific execution. I focused on making every adaptation read as the same idea.",
     context: "Campaign assets needed to capture attention quickly while adapting across audiences, placements, languages, and promotional messages.",
     move: "Built high-impact key visuals and translated them into flexible campaign systems without losing hierarchy, mood, or brand recognition.",
     evidence: "Visual design and retouching work delivered across multiple promotional campaigns during 2023–2024.",
