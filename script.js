@@ -2,19 +2,19 @@ const systemContent = {
   direction: {
     kicker: "01 — Direction",
     title: "Make the “why” visible before the team draws the “what.”",
-    copy: "I translate business priorities, market signals, and user evidence into a design direction the full product team can evaluate—not just admire.",
+    copy: "I turn business priorities, market signals and user evidence into a design direction the whole product team can evaluate, and not just admire.",
     list: ["Product and experience principles", "Decision narratives for executives", "Clear quality bars and success measures"],
   },
   systems: {
     kicker: "02 — Systems",
     title: "Reduce decision debt with standards that support judgment.",
-    copy: "A design system is more than components. I connect tokens, critique rituals, ownership, and handoff expectations so quality survives speed and scale.",
+    copy: "A design system is more than components. I connect tokens, critique, ownership and handoff expectations, so quality survives the sprint and the scale-up.",
     list: ["Design system governance", "Reusable review and delivery workflows", "Cross-functional source of truth"],
   },
   people: {
     kicker: "03 — People",
     title: "Build independent designers, not a queue for approvals.",
-    copy: "I set context and constraints, then coach people to make stronger decisions. The goal is a team that can explain, challenge, and own its work.",
+    copy: "I set context and constraints, then coach people toward better decisions. The goal is a team that can explain, challenge and own its work without queuing for my approval.",
     list: ["Hiring and capability mapping", "Direct, teachable design critique", "Ownership matched to readiness"],
   },
 };
