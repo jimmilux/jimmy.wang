@@ -27,7 +27,7 @@ const cases = {
     context: "A Web3 landing page with short sessions, low CTA engagement, an unclear visual hierarchy, and limited brand credibility.",
     move: "Analyzed heatmaps and contrast, clarified the information hierarchy, elevated trust signals, and connected the CTA language to the rocket concept.",
     evidence: "Delivered in two weeks. The redesigned landing page increased CTA clicks by 80% and improved engagement.",
-    quote: "Visual hierarchy became the bridge between product value and user action.",
+    quote: "People act on what they can see. Hierarchy decides what they see.",
   },
   c88: {
     index: "Project 02 — Gaming platform",
@@ -36,7 +36,7 @@ const cases = {
     context: "The existing identity and navigation reflected sports betting, while the new market favored slots and casino content. Large banners and horizontal category browsing also hurt discovery.",
     move: "Repositioned the brand, redesigned navigation and game categorization, reduced promotional clutter, and created a consistent mobile-first platform experience.",
     evidence: "The redesigned experience increased sign-ups by 53% and click-through rate by 48%, while improving navigation satisfaction and brand alignment.",
-    quote: "The strongest redesigns respond to market behavior, not just interface trends.",
+    quote: "Design for how the market plays, not for what is trending on Dribbble.",
   },
   "game-cards": {
     index: "Project 01 — Design operations at scale",

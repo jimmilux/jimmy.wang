@@ -20,8 +20,8 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
-        <h3>Turning an information-rich page into a clear path to action.</h3>
-        <p>When we took over this project, the existing landing page was underperforming. Although it was rich in information, it failed to effectively guide users to click the CTA. As a result, incoming traffic was not successfully converting.</p>
+        <h3>A page full of information and no idea where to send people.</h3>
+        <p>When we took over, the landing page had plenty to say and no way of getting visitors to click the CTA. Traffic arrived. It did not convert.</p>
         ${studyImage("assets/portfolio/typus-original.jpg", "Original Typus Finance platform showing yield infrastructure and DeFi gameplay features", "The original visual lacked emotional brand connection, professionalism, and credibility.")}
       </section>
 
@@ -49,8 +49,8 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">03 / Design analysis</p>
-        <h3>Attention data made the hierarchy problem measurable.</h3>
-        <p>To better understand user behavior, we conducted a detailed heatmap analysis of the landing page. It revealed where attention concentrated, what users missed, and how the visual journey broke down.</p>
+        <h3>Heatmaps settled the hierarchy argument.</h3>
+        <p>We ran a heatmap analysis to see where attention went, what visitors missed, and where the visual journey fell apart.</p>
         ${studyImage("assets/portfolio/typus-research.jpg", "Heatmap analysis of the original Typus Finance landing page", "The headline and primary CTA attracted attention, while essential features and metrics were frequently missed.")}
         <div class="study-metrics">
           <div><strong>6.8%</strong><span>Text visibility<br />below 11% average</span></div>
@@ -68,20 +68,20 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">04 / Design decisions</p>
         <div class="study-card-grid">
-          <article><span>01</span><h4>Immersive dark mode</h4><p>Key messages were emphasized, secondary elements subdued, and futuristic visuals plus micro-interactions introduced to express the high-tech DeFi brand.</p></article>
-          <article><span>02</span><h4>Stronger hierarchy</h4><p>Transaction volume, user count, and other trust-building data were elevated through contrast and placement.</p></article>
-          <article><span>03</span><h4>Clearer modules</h4><p>Trading, Earnings, and DeFi Gamification were separated into distinct, easier-to-digest groups.</p></article>
-          <article><span>04</span><h4>Motivating CTA</h4><p>“Launch” became “Start Your Engine!”, connecting the action to the rocket concept and giving the CTA more energy.</p></article>
+          <article><span>01</span><h4>Immersive dark mode</h4><p>Key messages got the light and secondary elements got dimmed. Futuristic visuals and micro-interactions gave a DeFi product the high-tech look it was missing.</p></article>
+          <article><span>02</span><h4>Stronger hierarchy</h4><p>Transaction volume, user count and other trust-building numbers moved up the page and got contrast to match.</p></article>
+          <article><span>03</span><h4>Clearer modules</h4><p>Trading, Earnings and DeFi Gamification became three separate groups, each easy to take in on its own.</p></article>
+          <article><span>04</span><h4>Motivating CTA</h4><p>“Launch” became “Start Your Engine!”, which fits the rocket concept and gives the button some energy.</p></article>
         </div>
       </section>
 
       <section class="study-section">
         <p class="study-eyebrow">05 / Solutions</p>
-        <h3>From structure to tested visual direction.</h3>
+        <h3>From structure to a direction we could test.</h3>
         ${studyImage("assets/portfolio/typus-wireframes.jpg", "Typus Finance wireframe explorations for desktop and mobile", "Initial wireframe explorations")}
         ${studyImage("assets/portfolio/typus-lofi.jpg", "Low-fidelity Typus Finance interface mockup", "Lo-fi mockup establishing the product structure and gamification areas")}
         <h4 class="study-subtitle">Heatmap validation</h4>
-        <p>Testing on the redesign showed attention concentrating more clearly around the key metrics, trading modules, and primary CTA.</p>
+        <p>On the redesign, attention gathered around the key metrics, the trading modules and the primary CTA, which is where we wanted it.</p>
         ${studyImage("assets/portfolio/typus-aoi-redesign.jpg", "Heatmap showing attention flow on the redesigned Typus interface", "Redesigned Areas of Interest")}
         <div class="study-metrics">
           <div><strong>14%</strong><span>Text visibility<br />above 11% average</span></div>
@@ -107,14 +107,14 @@ window.caseStudyContent = {
 
       <section class="study-section study-impact">
         <p class="study-eyebrow">07 / Impact</p>
-        <h3>The new direction improved both attention and action.</h3>
+        <h3>People looked at the right things, then clicked them.</h3>
         <div class="study-metrics study-metrics-large">
           <div><strong>+80%</strong><span>CTA clicks</span></div>
           <div><strong>+45%</strong><span>User engagement</span></div>
           <div><strong>+63%</strong><span>Strategy completion</span></div>
           <div><strong>−32%</strong><span>Support tickets</span></div>
         </div>
-        <p>The redesign also recorded an 87% user satisfaction rating. The work demonstrated how evidence-led hierarchy, stronger brand expression, and focused messaging can move a landing page from information delivery to conversion.</p>
+        <p>The redesign also recorded an 87% user satisfaction rating. Evidence-led hierarchy, a stronger brand and tighter messaging moved the page from telling people things to getting them to act.</p>
         <h4 class="study-subtitle">Next steps</h4>
         <ul>
           <li>Develop personalized strategy recommendations based on user behavior and goals.</li>
@@ -132,8 +132,8 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
-        <h3>From a sports-betting niche to a full casino platform.</h3>
-        <p>C88 Games, a leading online gaming platform in the Philippines, approached us to redesign its experience as the product expanded into a full-fledged online casino. The platform was rich in content and functionality, but weak visual identity, ineffective navigation, and limited local resonance made acquisition and retention difficult.</p>
+        <h3>A sportsbook that had to learn to be a casino.</h3>
+        <p>C88 Games, a leading online gaming platform in the Philippines, asked us to redesign the experience as the product grew into a full online casino. It had plenty of content and features. It also had a weak visual identity, awkward navigation and little local resonance, which made players hard to win and harder to keep.</p>
         <div class="study-columns">
           <div><h4>Original market</h4><p>Vietnam, where sports betting dominated the gambling landscape.</p></div>
           <div><h4>New market</h4><p>The Philippines, where slots and casino products required a complete rebranding and content-priority shift.</p></div>
@@ -155,8 +155,8 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">03 / User research</p>
-        <h3>Meeting the users.</h3>
-        <p>We interviewed active online gaming players in the Philippines, focusing on first impressions, game navigation, and emotional engagement.</p>
+        <h3>Asking the people who actually play.</h3>
+        <p>We interviewed active online gaming players in the Philippines about first impressions, finding games and how the product made them feel.</p>
         ${studyImage("assets/portfolio/c88-interview.jpg", "Users participating in a C88 research interview", "User interview session")}
         <div class="study-quote-grid">
           <blockquote>“It looks simple and clean… but not like a casino.”</blockquote>
@@ -165,9 +165,9 @@ window.caseStudyContent = {
         </div>
         <h4 class="study-subtitle">Pain points</h4>
         <ul>
-          <li>Horizontal swiping made the full set of game categories difficult to browse.</li>
-          <li>Oversized banners distracted users and reduced available content space.</li>
-          <li>The sportsbook visual language contradicted expectations of an integrated casino platform.</li>
+          <li>Horizontal swiping hid most game categories at any given moment.</li>
+          <li>Oversized banners distracted players and ate the space games needed.</li>
+          <li>The sportsbook look did not match what people expect from a casino.</li>
         </ul>
         ${studyImage("assets/portfolio/c88-market-analysis.jpg", "Comparison of competing online betting and casino interfaces", "Market analysis revealed different approaches to platform navigation and casino branding.")}
       </section>
@@ -175,26 +175,26 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">04 / Design decisions</p>
         <div class="study-decision">
-          <div><span>01</span><h4>Casino visual language</h4><p>A dark interface with high-contrast neon elements created a sleek, immersive atmosphere, reduced visual fatigue, and raised perceived value.</p></div>
+          <div><span>01</span><h4>Casino visual language</h4><p>A dark interface with high-contrast neon gave the product a casino atmosphere, eased visual fatigue and raised perceived value.</p></div>
           ${studyImage("assets/portfolio/c88-dark-theme.jpg", "C88 dark casino interface with neon visual elements", "Visual style and brand reinforcement")}
         </div>
         <div class="study-decision">
-          <div><span>02</span><h4>Navigation optimization</h4><p>A vertically scrollable hierarchy replaced repeated horizontal swiping. Categories were sequenced by usage, with popular games moved to the top.</p></div>
+          <div><span>02</span><h4>Navigation optimization</h4><p>One vertical scroll replaced the horizontal swiping. Categories follow how people play, with popular games at the top.</p></div>
           ${studyImage("assets/portfolio/c88-navigation.jpg", "Before and after comparison of C88 game navigation", "Game-category navigation redesign")}
         </div>
         <div class="study-decision">
-          <div><span>03</span><h4>Gamified retention</h4><p>Daily check-ins, lucky spins, task challenges, and bonuses introduced incentives at the start of the journey and encouraged return visits.</p></div>
+          <div><span>03</span><h4>Gamified retention</h4><p>Daily check-ins, lucky spins, task challenges and bonuses give players a reason to engage early and a reason to come back.</p></div>
           ${studyImage("assets/portfolio/c88-gamification.jpg", "C88 lucky wheel, daily sign-in, missions, and bonus features", "Engagement and retention features")}
         </div>
         <div class="study-decision">
-          <div><span>04</span><h4>Branded motion</h4><p>Microcopy and customized animation reinforced the brand’s personality at key waiting and reward moments.</p></div>
+          <div><span>04</span><h4>Branded motion</h4><p>Microcopy and custom animation give the brand a personality in the moments when players wait or win.</p></div>
           ${studyVideo("assets/portfolio/c88-motion.mp4", "Customized branded animation")}
         </div>
       </section>
 
       <section class="study-section">
         <p class="study-eyebrow">05 / Usability testing</p>
-        <p>We tested early prototypes to observe how players navigated the redesigned experience. The findings validated the overall direction and exposed friction points that were refined before final delivery.</p>
+        <p>We tested early prototypes and watched how players moved through them. The direction held up. The friction points we found were fixed before delivery.</p>
         ${studyImage("assets/portfolio/c88-usability.jpg", "Participants testing the redesigned C88 mobile platform", "Interactive usability-testing session")}
         <div class="study-quote-grid study-quote-grid-two">
           <blockquote>“The new design is very casino-esque. The interface is rich and detailed, very different from other brands.”</blockquote>
@@ -216,17 +216,17 @@ window.caseStudyContent = {
 
       <section class="study-section study-impact">
         <p class="study-eyebrow">07 / Impact and takeaways</p>
-        <h3>A localized casino experience with measurable business impact.</h3>
+        <h3>A casino built for how the Philippines plays, with numbers to show for it.</h3>
         <div class="study-metrics study-metrics-large">
           <div><strong>+53%</strong><span>Sign-up rate</span></div>
           <div><strong>+48%</strong><span>Click-through rate</span></div>
           <div><strong>↑</strong><span>Navigation satisfaction</span></div>
           <div><strong>↑</strong><span>Brand alignment</span></div>
         </div>
-        <p>By redesigning C88 Games around local user expectations and behavior, the platform moved from a generic sportsbook into a visually engaging, gamified casino experience. The work improved usability, brand perception, engagement, and retention.</p>
+        <p>Once the product was built around local expectations and behavior, a generic sportsbook became an engaging, gamified casino. Usability, brand perception, engagement and retention all improved.</p>
         <ul>
-          <li>Culturally aware visual style, tone of voice, and trust signals were essential to conversion.</li>
-          <li>Microcopy and interaction design helped emotionally activate users at key moments.</li>
+          <li>Conversion depended on a visual style, tone of voice and trust signals that felt local.</li>
+          <li>Microcopy and interaction design moved players emotionally at the moments that mattered.</li>
           <li>Future iterations should add deeper accessibility audits and earlier A/B testing.</li>
         </ul>
         <h4 class="study-subtitle">Next steps</h4>
@@ -246,9 +246,9 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">Overview</p>
-        <h3>Turning a production task into a design capability.</h3>
-        <p>Every new game provider brings another wave of multilingual artwork. I treated this as an operating problem, not a production one: how does a design organization absorb that demand without its quality depending on one person?</p>
-        <p>My answer was a system with written standards, AI-assisted execution and clear human accountability. This case follows one 82-game run: what the system delivered, where it failed, and what that means for scaling it.</p>
+        <h3>The cards were never the hard part.</h3>
+        <p>Every new game provider brings another wave of multilingual artwork. I treated it as an operating problem: how does a design organization absorb that demand without quality depending on one person?</p>
+        <p>My answer: written standards, AI-assisted execution, and people who stay accountable. This case follows one 82-game run: what the system delivered, where it failed, and what that means for scaling it.</p>
         <div class="study-table-wrap"><table class="study-table">
           <thead><tr><th>Direction</th><th>Systems</th><th>People</th></tr></thead>
           <tbody><tr><td>Make quality a property of the process, not of an individual.</td><td>Shared components, testable rules, an operating manual and reusable AI skills.</td><td>AI executes. People own intent, exceptions and approval.</td></tr></tbody>
@@ -271,7 +271,7 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">01 / The leadership question</p>
         <h3>The bottleneck was never only production.</h3>
-        <p>Card production looks like execution work. Underneath, it is full of judgment: what to do when an asset is missing, how far AI may redraw a client’s art, when a title should wrap or shrink. When those calls live in one designer’s head, the team cannot scale, hand over or audit them.</p>
+        <p>Card production looks like execution. Underneath it is a stack of judgment calls: what to do when an asset is missing, how far AI may redraw a client’s art, when a title should wrap and when it should shrink. Keep those calls in one designer’s head and the team can’t scale, hand over or audit them, or let that designer take a holiday.</p>
         <p>I set one bar for success: <strong>any designer in the organization should be able to produce the same output.</strong></p>
         <div class="study-columns">
           <div><h4>My role</h4><p>I defined the problem, set the quality rules, made the trade-off calls and designed the review process.</p></div>
@@ -351,7 +351,7 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">07 / What I would do next</p>
         <h3>Adoption and measurement make it real.</h3>
-        <p>Documentation makes a capability possible. Adoption and measurement make it real.</p>
+        <p>A manual shows the author can explain the process. The test is whether someone else can run it.</p>
         <ul>
           <li><strong>Prove transfer.</strong> Have a designer who did not build it run a batch from the manual alone.</li>
           <li><strong>Set a scorecard.</strong> Lead time per batch, first-pass approval rate, errors caught before and after review, cost per title.</li>
@@ -369,8 +369,8 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
-        <h3>Campaign design built for attention, adaptation, and brand recognition.</h3>
-        <p>A collection of promotional and campaign work created across 2023–2024, showcasing visual direction, image retouching, composition, localized messaging, and execution across different digital placements.</p>
+        <h3>Same idea, every placement.</h3>
+        <p>Promotional and campaign work from 2023–2024: visual direction, retouching, composition, localized messaging, and execution across digital placements.</p>
       </section>
 
       <section class="study-section">
