@@ -67,7 +67,7 @@ TEMPLATE = """<!doctype html>
         </div>
         <div class="hero-foot">
           <p>Product strategy · Design operations · Team growth · Experience quality</p>
-          <span>Scroll to examine the evidence</span>
+          <span>Scroll for the evidence</span>
         </div>
         </div>
       </section>
@@ -76,7 +76,7 @@ TEMPLATE = """<!doctype html>
         <div class="section-heading" data-reveal>
           <p class="section-index">01 / Leadership system</p>
           <h2 id="leadership-title">Design leadership is an operating system, not a title.</h2>
-          <p>I connect executive intent to the everyday decisions a team can actually repeat.</p>
+          <p>I connect what executives want to the everyday decisions a team can actually repeat.</p>
         </div>
 
         <div class="system-layout" data-reveal style="--d:.08s">
@@ -96,7 +96,7 @@ TEMPLATE = """<!doctype html>
           <div class="system-detail" aria-live="polite">
             <p class="detail-kicker" id="system-kicker">01 — Direction</p>
             <h3 id="system-title">Make the “why” visible before the team draws the “what.”</h3>
-            <p id="system-copy">I translate business priorities, market signals, and user evidence into a design direction the full product team can evaluate—not just admire.</p>
+            <p id="system-copy">I turn business priorities, market signals and user evidence into a design direction the whole product team can evaluate, and not just admire.</p>
             <ul id="system-list">
               <li>Product and experience principles</li>
               <li>Decision narratives for executives</li>
@@ -110,7 +110,7 @@ TEMPLATE = """<!doctype html>
       <section class="work section-shell" id="work" aria-labelledby="work-title">
         <div class="section-heading work-heading" data-reveal>
           <p class="section-index">02 / Evidence</p>
-          <h2 id="work-title">Selected work, grounded in real products and outcomes.</h2>
+          <h2 id="work-title">Selected work from real products, with the outcomes attached.</h2>
         </div>
 
         <div class="case-grid">
@@ -133,7 +133,7 @@ __CASES__
       <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
         <div class="contact-heading" data-reveal>
           <p class="section-index">04 / Contact</p>
-          <h2 id="contact-title">Let’s make design quality a business capability.</h2>
+          <h2 id="contact-title">Let’s make design quality something the business can count on.</h2>
         </div>
         <div class="contact-list" aria-label="Contact details" data-reveal>
           <a href="mailto:jimmilux@proton.me"><span>Email</span><strong>jimmilux@proton.me</strong></a>
