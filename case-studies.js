@@ -247,13 +247,11 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">Overview</p>
         <h3>The cards were never the hard part.</h3>
-        <p>Every new game provider brings another wave of multilingual artwork. I treated it as an operating problem: how does a design organization absorb that demand without quality depending on one person?</p>
-        <p>My answer: written standards, AI-assisted execution, and people who stay accountable. This case follows one 82-game run: what the system delivered, where it failed, and what that means for scaling it.</p>
+        <p>I treated it as an operating problem, not a production one. My answer: written standards, AI-assisted execution, and people who stay accountable. This case follows one 82-game run: what the system delivered, where it failed, and what that means for scaling it.</p>
         <div class="study-table-wrap"><table class="study-table">
           <thead><tr><th>Direction</th><th>Systems</th><th>People</th></tr></thead>
           <tbody><tr><td>Make quality a property of the process, not of an individual.</td><td>Shared components, testable rules, an operating manual and reusable AI skills.</td><td>AI executes. People own intent, exceptions and approval.</td></tr></tbody>
         </table></div>
-        <blockquote>Speed is only an advantage if the organization can trust what comes out.</blockquote>
       </section>
 
       <section class="study-section">

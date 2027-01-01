@@ -41,9 +41,9 @@ const cases = {
   "game-cards": {
     index: "Project 01 — Design operations at scale",
     title: "Making card production something any designer on the team can run.",
-    summary: "Every new game provider brings another wave of multilingual artwork. I treated it as an operating problem: how does a design organization absorb that demand without quality depending on one person?",
-    context: "One 82-game run: 246 cards in English, Simplified Chinese and Traditional Chinese. Artwork took 6 min 22 s to generate and the run about 40 minutes end to end (estimate).",
-    move: "Written standards, AI-assisted execution and people on the hook. AI executes. People own intent, exceptions and approval.",
+    summary: "A new game provider means another wave of multilingual artwork. How does a design team absorb that without quality depending on one person?",
+    context: "Each provider sends a batch of 303×404 cards, often 50+ games, in English, Simplified Chinese and Traditional Chinese.",
+    move: "I wrote taste down as testable rules, let AI do the execution, and kept approval with people.",
     evidence: "One title's cards were built with the wrong art, and the self-check waved them through. We were checking craft, not identity. The fix and reviewer approval are still open.",
     quote: "Speed is only an advantage if the organization can trust what comes out.",
   },
