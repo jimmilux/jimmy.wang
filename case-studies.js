@@ -182,7 +182,7 @@ window.caseStudyContent = {
           <li>Oversized banners distracted players and ate the space games needed.</li>
           <li>The sportsbook look did not match what people expect from a casino.</li>
         </ul>
-        ${studyImage("assets/hd/c88-market-analysis.webp", "Comparison of competing online betting and casino interfaces", "Market analysis revealed different approaches to platform navigation and casino branding.")}
+        ${studyImage("assets/hd/c88-market-comparison.webp", "Comparison of the 20BET, 22BET, BC.GAME, BET88 and C88 mobile home pages. Promotion takes 42, 19, 25, 30 and 17 percent of the screen. The first game appears 65, 44, 49, 45 and 26 percent down. C88 is shown with its new side navigation and is the lightest of the five.", "Page structure and visual style compared. C88 has its new navigation but not yet the dark theme. Competitor screens: January 2027.")}
       </section>
 
       <section class="study-section">

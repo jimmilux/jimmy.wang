@@ -386,7 +386,7 @@ if ("IntersectionObserver" in window && spyTargets.length) {
     zoomed = on;
     lb.classList.toggle("is-zoomed", on);
     if (on) {
-      const w = Math.max(img.naturalWidth, window.innerWidth * 1.6);
+      const w = Math.min(img.naturalWidth, Math.max(window.innerWidth * 1.6, 1400));
       img.style.width = `${w}px`;
       stage.scrollLeft = Math.max(0, w * px - stage.clientWidth / 2);
       stage.scrollTop = Math.max(0, img.offsetHeight * py - stage.clientHeight / 2);
