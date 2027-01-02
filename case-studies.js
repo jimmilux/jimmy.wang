@@ -27,13 +27,13 @@ const leadershipLens = (direction, systems, people) => `
 window.caseStudyContent = {
   typus: {
     body: `
-      ${studyImage("assets/portfolio/typus-hero.jpg", "Typus Finance hero design with the redesigned interface", "Typus Finance — landing page redesign")}
+      ${studyImage("assets/hd/typus-hero.webp", "Typus Finance hero design with the redesigned interface", "Typus Finance — landing page redesign")}
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
         <h3>A page full of information and no idea where to send people.</h3>
         <p>When we took over, the landing page had plenty to say and no way of getting visitors to click the CTA. Traffic arrived. It did not convert.</p>
-        ${studyImage("assets/portfolio/typus-original.jpg", "Original Typus Finance platform showing yield infrastructure and DeFi gameplay features", "The original visual lacked emotional brand connection, professionalism, and credibility.")}
+        ${studyImage("assets/hd/typus-original.webp", "Original Typus Finance platform showing yield infrastructure and DeFi gameplay features", "The original visual lacked emotional brand connection, professionalism, and credibility.")}
       </section>
       ${leadershipLens("Set one job for the page: understand the value, trust it, click the CTA. The quality bar was measurable, with primary actions targeted at 16–18% visibility.", "A repeatable method: heatmap and contrast analysis before design, and the same heatmaps to validate the result after.", "Decisions rested on attention data the team could check, not on anyone’s taste.")}
 
@@ -63,14 +63,14 @@ window.caseStudyContent = {
         <p class="study-eyebrow">03 / Design analysis</p>
         <h3>Heatmaps settled the hierarchy argument.</h3>
         <p>We ran a heatmap analysis to see where attention went, what visitors missed, and where the visual journey fell apart.</p>
-        ${studyImage("assets/portfolio/typus-research.jpg", "Heatmap analysis of the original Typus Finance landing page", "The headline and primary CTA attracted attention, while essential features and metrics were frequently missed.")}
+        ${studyImage("assets/hd/typus-research.webp", "Heatmap analysis of the original Typus Finance landing page", "The headline and primary CTA attracted attention, while essential features and metrics were frequently missed.")}
         <div class="study-metrics">
           <div><strong>6.8%</strong><span>Text visibility<br />below 11% average</span></div>
           <div><strong>5.1%</strong><span>Subheading visibility<br />below 10% average</span></div>
           <div><strong>35.1%</strong><span>Heading visibility<br />above 19% average</span></div>
           <div><strong>4.9%</strong><span>CTA visibility<br />above 2.4% average</span></div>
         </div>
-        ${studyImage("assets/portfolio/typus-aoi-original.jpg", "Areas of Interest analysis for the original Typus page", "Heatmap and Areas of Interest")}
+        ${studyImage("assets/hd/typus-aoi-original.webp", "Areas of Interest analysis for the original Typus page", "Heatmap and Areas of Interest")}
         <div class="study-columns study-columns-compact">
           <div><h4>Key findings</h4><ul><li>14–15% attention values appeared across both critical and non-critical elements.</li><li>Functional modules and navigation had insufficient contrast.</li></ul></div>
           <div><h4>Opportunities</h4><ul><li>Raise primary actions toward 16–18% target visibility.</li><li>Create clearer separation between trading modules and supporting information.</li></ul></div>
@@ -90,11 +90,11 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">05 / Solutions</p>
         <h3>From structure to a direction we could test.</h3>
-        ${studyImage("assets/portfolio/typus-wireframes.jpg", "Typus Finance wireframe explorations for desktop and mobile", "Initial wireframe explorations")}
-        ${studyImage("assets/portfolio/typus-lofi.jpg", "Low-fidelity Typus Finance interface mockup", "Lo-fi mockup establishing the product structure and gamification areas")}
+        ${studyImage("assets/hd/typus-wireframes.webp", "Typus Finance wireframe explorations for desktop and mobile", "Initial wireframe explorations")}
+        ${studyImage("assets/hd/typus-lofi.webp", "Low-fidelity Typus Finance interface mockup", "Lo-fi mockup establishing the product structure and gamification areas")}
         <h4 class="study-subtitle">Heatmap validation</h4>
         <p>On the redesign, attention gathered around the key metrics, the trading modules and the primary CTA, which is where we wanted it.</p>
-        ${studyImage("assets/portfolio/typus-aoi-redesign.jpg", "Heatmap showing attention flow on the redesigned Typus interface", "Redesigned Areas of Interest")}
+        ${studyImage("assets/hd/typus-aoi-redesign.webp", "Heatmap showing attention flow on the redesigned Typus interface", "Redesigned Areas of Interest")}
         <div class="study-metrics">
           <div><strong>14%</strong><span>Text visibility<br />above 11% average</span></div>
           <div><strong>11.4%</strong><span>Subheading visibility<br />above 10% average</span></div>
@@ -106,15 +106,15 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">06 / Before and after</p>
         <div class="study-media-grid study-media-grid-tall">
-          ${studyImage("assets/portfolio/typus-contrast-original.jpg", "Original Typus Finance contrast map", "Original: important and secondary UI competed for attention")}
-          ${studyImage("assets/portfolio/typus-contrast-redesign.jpg", "Redesigned Typus Finance contrast map", "Redesign: CTAs, metrics, and modules form clearer focal areas")}
+          ${studyImage("assets/hd/typus-contrast-original.webp", "Original Typus Finance contrast map", "Original: important and secondary UI competed for attention")}
+          ${studyImage("assets/hd/typus-contrast-redesign.webp", "Redesigned Typus Finance contrast map", "Redesign: CTAs, metrics, and modules form clearer focal areas")}
         </div>
         <ul class="study-callout-list">
           <li>Dark mode improved readability by 40%.</li>
           <li>Key CTAs reached high-contrast values of 16–17%.</li>
           <li>Distinct color-temperature zones clarified module boundaries.</li>
         </ul>
-        ${studyImage("assets/portfolio/typus-final.jpg", "Before-and-after comparison of the final Typus Finance design", "Final design implementation")}
+        ${studyImage("assets/hd/typus-final.webp", "Before-and-after comparison of the final Typus Finance design", "Final design implementation")}
       </section>
 
       <section class="study-section study-impact">
@@ -140,7 +140,7 @@ window.caseStudyContent = {
 
   c88: {
     body: `
-      ${studyImage("assets/portfolio/c88-hero.jpg", "C88 Games redesigned mobile casino platform", "C88 Games — platform redesign for the Philippines market")}
+      ${studyImage("assets/hd/c88-hero.webp", "C88 Games redesigned mobile casino platform", "C88 Games — platform redesign for the Philippines market")}
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
@@ -170,7 +170,7 @@ window.caseStudyContent = {
         <p class="study-eyebrow">03 / User research</p>
         <h3>Asking the people who actually play.</h3>
         <p>We interviewed active online gaming players in the Philippines about first impressions, finding games and how the product made them feel.</p>
-        ${studyImage("assets/portfolio/c88-interview.jpg", "Users participating in a C88 research interview", "User interview session")}
+        ${studyImage("assets/hd/c88-interview.webp", "Users participating in a C88 research interview", "User interview session")}
         <div class="study-quote-grid">
           <blockquote>“It looks simple and clean… but not like a casino.”</blockquote>
           <blockquote>“I usually play slot machines, sabong, and instant games.”</blockquote>
@@ -182,22 +182,22 @@ window.caseStudyContent = {
           <li>Oversized banners distracted players and ate the space games needed.</li>
           <li>The sportsbook look did not match what people expect from a casino.</li>
         </ul>
-        ${studyImage("assets/portfolio/c88-market-analysis.jpg", "Comparison of competing online betting and casino interfaces", "Market analysis revealed different approaches to platform navigation and casino branding.")}
+        ${studyImage("assets/hd/c88-market-analysis.webp", "Comparison of competing online betting and casino interfaces", "Market analysis revealed different approaches to platform navigation and casino branding.")}
       </section>
 
       <section class="study-section">
         <p class="study-eyebrow">04 / Design decisions</p>
         <div class="study-decision">
           <div><span>01</span><h4>Casino visual language</h4><p>A dark interface with high-contrast neon gave the product a casino atmosphere, eased visual fatigue and raised perceived value.</p></div>
-          ${studyImage("assets/portfolio/c88-dark-theme.jpg", "C88 dark casino interface with neon visual elements", "Visual style and brand reinforcement")}
+          ${studyImage("assets/hd/c88-dark-theme.webp", "C88 dark casino interface with neon visual elements", "Visual style and brand reinforcement")}
         </div>
         <div class="study-decision">
           <div><span>02</span><h4>Navigation optimization</h4><p>One vertical scroll replaced the horizontal swiping. Categories follow how people play, with popular games at the top.</p></div>
-          ${studyImage("assets/portfolio/c88-navigation.jpg", "Before and after comparison of C88 game navigation", "Game-category navigation redesign")}
+          ${studyImage("assets/hd/c88-navigation.webp", "Before and after comparison of C88 game navigation", "Game-category navigation redesign")}
         </div>
         <div class="study-decision">
           <div><span>03</span><h4>Gamified retention</h4><p>Daily check-ins, lucky spins, task challenges and bonuses give players a reason to engage early and a reason to come back.</p></div>
-          ${studyImage("assets/portfolio/c88-gamification.jpg", "C88 lucky wheel, daily sign-in, missions, and bonus features", "Engagement and retention features")}
+          ${studyImage("assets/hd/c88-gamification.webp", "C88 lucky wheel, daily sign-in, missions, and bonus features", "Engagement and retention features")}
         </div>
         <div class="study-decision">
           <div><span>04</span><h4>Branded motion</h4><p>Microcopy and custom animation give the brand a personality in the moments when players wait or win.</p></div>
@@ -208,7 +208,7 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">05 / Usability testing</p>
         <p>We tested early prototypes and watched how players moved through them. The direction held up. The friction points we found were fixed before delivery.</p>
-        ${studyImage("assets/portfolio/c88-usability.jpg", "Participants testing the redesigned C88 mobile platform", "Interactive usability-testing session")}
+        ${studyImage("assets/hd/c88-usability.webp", "Participants testing the redesigned C88 mobile platform", "Interactive usability-testing session")}
         <div class="study-quote-grid study-quote-grid-two">
           <blockquote>“The new design is very casino-esque. The interface is rich and detailed, very different from other brands.”</blockquote>
           <blockquote>“The games are categorized at a glance, with the most frequently played ones at the top.”</blockquote>
@@ -217,14 +217,14 @@ window.caseStudyContent = {
 
       <section class="study-section">
         <p class="study-eyebrow">06 / Final design</p>
-        ${studyImage("assets/portfolio/c88-process.jpg", "C88 sketches, wireframes, and high-fidelity mockups", "Sketch → wireframe → mockup")}
+        ${studyImage("assets/hd/c88-process.webp", "C88 sketches, wireframes, and high-fidelity mockups", "Sketch → wireframe → mockup")}
         <div class="study-media-grid">
-          ${studyImage("assets/portfolio/c88-daily-signin.jpg", "C88 daily sign-in experience", "Daily sign-in activity")}
-          ${studyImage("assets/portfolio/c88-holiday.jpg", "C88 holiday campaign theme", "Customized holiday theme")}
-          ${studyImage("assets/portfolio/c88-vip.jpg", "C88 VIP bonus experience", "VIP bonus")}
-          ${studyImage("assets/c88-games.jpg", "C88 game lobby and wheel of fortune mobile screens", "Mobile platform overview")}
+          ${studyImage("assets/hd/c88-daily-signin.webp", "C88 daily sign-in experience", "Daily sign-in activity")}
+          ${studyImage("assets/hd/c88-holiday.webp", "C88 holiday campaign theme", "Customized holiday theme")}
+          ${studyImage("assets/hd/c88-vip.webp", "C88 VIP bonus experience", "VIP bonus")}
+          ${studyImage("assets/hd/c88-games.webp", "C88 game lobby and wheel of fortune mobile screens", "Mobile platform overview")}
         </div>
-        ${studyImage("assets/portfolio/c88-final.jpg", "C88 mobile app screens showing missions, promotions, and the game lobby", "Dark backgrounds, neon highlights, and detailed graphics create a cohesive casino atmosphere.")}
+        ${studyImage("assets/hd/c88-final.webp", "C88 mobile app screens showing missions, promotions, and the game lobby", "Dark backgrounds, neon highlights, and detailed graphics create a cohesive casino atmosphere.")}
       </section>
 
       <section class="study-section study-impact">
@@ -255,7 +255,7 @@ window.caseStudyContent = {
 
   "game-cards": {
     body: `
-      ${studyImage("assets/game-cards-cover.webp", "A ticket feeding three games through the pipeline: source art, AI-cleaned art and finished game cards", "One ticket, three games: source art, AI-cleaned art, finished card.")}
+      ${studyImage("assets/hd/game-cards-cover.webp", "A ticket feeding three games through the pipeline: source art, AI-cleaned art and finished game cards", "One ticket, three games: source art, AI-cleaned art, finished card.")}
 
       <section class="study-section">
         <p class="study-eyebrow">Overview</p>
@@ -314,9 +314,9 @@ window.caseStudyContent = {
         <p class="study-eyebrow">03 / What the system produced</p>
         <h3>Before and after.</h3>
         <p>This run re-produced an already approved ticket on a new page, leaving the original work untouched. Each set reads left to right: source art, AI-cleaned art, finished card.</p>
-        ${studyImage("assets/game-cards/alien.webp", "Source art, cleaned art and finished card: the character is kept and the title area becomes background", "The character and composition carry over. The title area becomes extended background.")}
-        ${studyImage("assets/game-cards/riches.webp", "Source art, cleaned art and finished card: coins and treasure generated in the lower half", "The lower half, hidden by the title, is rebuilt with coins and treasure.")}
-        ${studyImage("assets/game-cards/jewels.webp", "Source art, cleaned art and finished card: body, plants and path generated", "Here the model invents a body, foliage and a path. This is new artwork, so it needs a reviewer’s approval.")}
+        ${studyImage("assets/hd/alien.webp", "Source art, cleaned art and finished card: the character is kept and the title area becomes background", "The character and composition carry over. The title area becomes extended background.")}
+        ${studyImage("assets/hd/riches.webp", "Source art, cleaned art and finished card: coins and treasure generated in the lower half", "The lower half, hidden by the title, is rebuilt with coins and treasure.")}
+        ${studyImage("assets/hd/jewels.webp", "Source art, cleaned art and finished card: body, plants and path generated", "Here the model invents a body, foliage and a path. This is new artwork, so it needs a reviewer’s approval.")}
       </section>
 
       <section class="study-section">
@@ -339,7 +339,7 @@ window.caseStudyContent = {
         <p class="study-eyebrow">05 / The failure that mattered</p>
         <h3>The self-check passed the wrong art.</h3>
         <p>A retry picked up another game’s source image. Three cards, one per language, carried the wrong art. The self-check passed them.</p>
-        ${studyImage("assets/game-cards/wrong-art.webp", "Source art of the affected title, its card with the wrong art, and the card the art belongs to", "Left to right: the correct source art, the card as built, and the game the art actually belongs to.")}
+        ${studyImage("assets/hd/wrong-art.webp", "Source art of the affected title, its card with the wrong art, and the card the art belongs to", "Left to right: the correct source art, the card as built, and the game the art actually belongs to.")}
         <p>The root cause was in the system, not just in one step. We checked craft (leftover logos, line breaks) but not identity (is this the right game?). When output is produced in minutes, <strong>verification has to be designed as deliberately as production.</strong></p>
         <p>The controls I am adding:</p>
         <div class="study-table-wrap"><table class="study-table">
@@ -375,7 +375,7 @@ window.caseStudyContent = {
 
   "visual-design": {
     body: `
-      ${studyImage("assets/visual-design.jpg", "Casino promotional billboard created for a 100 percent reward campaign", "Visual Design — promotional and campaign work")}
+      ${studyImage("assets/hd/visual-design.webp", "Casino promotional billboard created for a 100 percent reward campaign", "Visual Design — promotional and campaign work")}
 
       <section class="study-section">
         <p class="study-eyebrow">01 / Overview</p>
@@ -387,17 +387,17 @@ window.caseStudyContent = {
       <section class="study-section">
         <p class="study-eyebrow">02 / Selected work</p>
         <div class="study-gallery">
-          ${studyImage("assets/portfolio/visual-05.jpg", "Promotional casino campaign key visual", "Campaign key visual 01")}
-          ${studyImage("assets/portfolio/visual-06.jpg", "Casino promotional design with branded composition", "Campaign key visual 02")}
-          ${studyImage("assets/portfolio/visual-07.jpg", "Promotional visual design for an online gaming campaign", "Campaign key visual 03")}
-          ${studyImage("assets/portfolio/visual-08.jpg", "Wide-format online gaming promotional banner", "Digital campaign banner")}
-          ${studyImage("assets/portfolio/visual-09.jpg", "Localized casino promotion artwork", "Localized promotional design 01")}
-          ${studyImage("assets/portfolio/visual-10.jpg", "Localized digital gaming campaign visual", "Localized promotional design 02")}
-          ${studyImage("assets/portfolio/visual-11.jpg", "Casino campaign art direction and retouching", "Campaign art direction 01")}
-          ${studyImage("assets/portfolio/visual-12.jpg", "Online casino banner campaign design", "Campaign art direction 02")}
-          ${studyImage("assets/portfolio/visual-13.jpg", "Gaming promotion with visual effects and typography", "Promotional composition")}
-          ${studyImage("assets/portfolio/visual-14.jpg", "Digital campaign visual for casino marketing", "Marketing visual")}
-          ${studyImage("assets/portfolio/visual-15.jpg", "Casino campaign image retouching and layout", "Retouching and campaign layout")}
+          ${studyImage("assets/hd/visual-05.webp", "Promotional casino campaign key visual", "Campaign key visual 01")}
+          ${studyImage("assets/hd/visual-06.webp", "Casino promotional design with branded composition", "Campaign key visual 02")}
+          ${studyImage("assets/hd/visual-07.webp", "Promotional visual design for an online gaming campaign", "Campaign key visual 03")}
+          ${studyImage("assets/hd/visual-08.webp", "Wide-format online gaming promotional banner", "Digital campaign banner")}
+          ${studyImage("assets/hd/visual-09.webp", "Localized casino promotion artwork", "Localized promotional design 01")}
+          ${studyImage("assets/hd/visual-10.webp", "Localized digital gaming campaign visual", "Localized promotional design 02")}
+          ${studyImage("assets/hd/visual-11.webp", "Casino campaign art direction and retouching", "Campaign art direction 01")}
+          ${studyImage("assets/hd/visual-12.webp", "Online casino banner campaign design", "Campaign art direction 02")}
+          ${studyImage("assets/hd/visual-13.webp", "Gaming promotion with visual effects and typography", "Promotional composition")}
+          ${studyImage("assets/hd/visual-14.webp", "Digital campaign visual for casino marketing", "Marketing visual")}
+          ${studyImage("assets/hd/visual-15.webp", "Casino campaign image retouching and layout", "Retouching and campaign layout")}
         </div>
       </section>
     `,
