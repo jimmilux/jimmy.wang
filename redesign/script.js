@@ -352,3 +352,89 @@ if ("IntersectionObserver" in window && spyTargets.length) {
   }, { rootMargin: "-45% 0px -50% 0px" });
   spyTargets.forEach((s) => spy.observe(s));
 }
+
+// ── Image lightbox: click any case-study image to view it large ─────────────
+(() => {
+  const body = document.querySelector("#dialog-body");
+  const lb = document.createElement("dialog");
+  lb.className = "lightbox";
+  lb.setAttribute("aria-label", "Image viewer");
+  lb.innerHTML = `
+    <div class="lb-stage"><img alt=""></div>
+    <p class="lb-cap"></p>
+    <span class="lb-count"></span>
+    <button class="lb-btn lb-close" type="button" aria-label="Close image">✕</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous image">‹</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next image">›</button>`;
+  document.body.appendChild(lb);
+  const stage = lb.querySelector(".lb-stage");
+  const img = stage.querySelector("img");
+  const cap = lb.querySelector(".lb-cap");
+  const count = lb.querySelector(".lb-count");
+  let list = [];
+  let index = 0;
+  let zoomed = false;
+
+  const images = () => [...body.querySelectorAll("img")];
+
+  // Make the images discoverable and keyboard reachable.
+  new MutationObserver(() => {
+    images().forEach((el) => { el.tabIndex = 0; el.setAttribute("role", "button"); el.setAttribute("aria-label", `View larger: ${el.alt || "image"}`); });
+  }).observe(body, { childList: true });
+
+  const setZoom = (on, px = 0.5, py = 0.5) => {
+    zoomed = on;
+    lb.classList.toggle("is-zoomed", on);
+    if (on) {
+      const w = Math.max(img.naturalWidth, window.innerWidth * 1.6);
+      img.style.width = `${w}px`;
+      stage.scrollLeft = Math.max(0, w * px - stage.clientWidth / 2);
+      stage.scrollTop = Math.max(0, img.offsetHeight * py - stage.clientHeight / 2);
+    } else {
+      img.style.width = "";
+      stage.scrollTo(0, 0);
+    }
+  };
+
+  const show = (i) => {
+    index = (i + list.length) % list.length;
+    const src = list[index];
+    setZoom(false);
+    img.src = src.currentSrc || src.src;
+    img.alt = src.alt || "";
+    const fc = src.closest("figure")?.querySelector("figcaption");
+    cap.textContent = fc ? fc.textContent.trim() : src.alt || "";
+    count.textContent = list.length > 1 ? `${index + 1} / ${list.length}` : "";
+    lb.classList.toggle("is-single", list.length < 2);
+  };
+
+  const openBox = (target) => {
+    list = images();
+    const i = list.indexOf(target);
+    if (i < 0) return;
+    show(i);
+    lb.showModal();
+  };
+
+  body.addEventListener("click", (e) => { const t = e.target.closest("img"); if (t) openBox(t); });
+  body.addEventListener("keydown", (e) => {
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches("img")) { e.preventDefault(); openBox(e.target); }
+  });
+
+  img.addEventListener("click", (e) => {
+    if (zoomed) return setZoom(false);
+    const r = img.getBoundingClientRect();
+    setZoom(true, (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
+  });
+  lb.querySelector(".lb-close").addEventListener("click", () => lb.close());
+  lb.querySelector(".lb-prev").addEventListener("click", () => show(index - 1));
+  lb.querySelector(".lb-next").addEventListener("click", () => show(index + 1));
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target === stage) lb.close(); });
+  lb.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") show(index - 1);
+    if (e.key === "ArrowRight") show(index + 1);
+  });
+  // Escape closes only the viewer; the case study stays open underneath.
+  lb.addEventListener("cancel", (e) => { e.stopPropagation(); });
+  lb.addEventListener("close", () => { img.removeAttribute("src"); });
+})();
