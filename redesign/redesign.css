@@ -327,3 +327,8 @@ h1, h2, h3, h4 { font-family: var(--headline); font-weight: var(--display-weight
   [data-theme="light"] { --soft: #1d1d1f; --mute: #424245; }
   .topbar, .case-card, .about-signals > div, .system-layout { border-color: currentColor; }
 }
+
+/* Leadership lens tags on case cards */
+.case-lens { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 0; padding: 0; list-style: none; }
+.case-lens li { padding: 5px 11px; border: 1px solid var(--line, rgba(255,255,255,.14)); border-radius: 999px; color: var(--mute); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+.case-lens + .case-result { padding-top: 34px; }
