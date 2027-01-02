@@ -13,6 +13,17 @@ const studyVideo = (src, caption = "") => `
     ${caption ? `<figcaption>${caption}</figcaption>` : ""}
   </figure>`;
 
+const leadershipLens = (direction, systems, people) => `
+      <section class="study-section">
+        <p class="study-eyebrow">Leadership lens</p>
+        <h3>Direction, systems, people: what this case shows.</h3>
+        <div class="study-card-grid study-card-grid-three">
+          <article><span>01</span><h4>Direction</h4><p>${direction}</p></article>
+          <article><span>02</span><h4>Systems</h4><p>${systems}</p></article>
+          <article><span>03</span><h4>People</h4><p>${people}</p></article>
+        </div>
+      </section>`;
+
 window.caseStudyContent = {
   typus: {
     body: `
@@ -24,6 +35,7 @@ window.caseStudyContent = {
         <p>When we took over, the landing page had plenty to say and no way of getting visitors to click the CTA. Traffic arrived. It did not convert.</p>
         ${studyImage("assets/portfolio/typus-original.jpg", "Original Typus Finance platform showing yield infrastructure and DeFi gameplay features", "The original visual lacked emotional brand connection, professionalism, and credibility.")}
       </section>
+      ${leadershipLens("Set one job for the page: understand the value, trust it, click the CTA. The quality bar was measurable, with primary actions targeted at 16–18% visibility.", "A repeatable method: heatmap and contrast analysis before design, and the same heatmaps to validate the result after.", "Decisions rested on attention data the team could check, not on anyone’s taste.")}
 
       <section class="study-section">
         <p class="study-eyebrow">02 / Goals and challenges</p>
@@ -139,6 +151,7 @@ window.caseStudyContent = {
           <div><h4>New market</h4><p>The Philippines, where slots and casino products required a complete rebranding and content-priority shift.</p></div>
         </div>
       </section>
+      ${leadershipLens("Repositioned a sportsbook as a casino-first product for the Philippines, with player interviews shaping the direction.", "A design system, brand visual guidelines and marketing material, so the platform stayed consistent across surfaces.", "I coached 5 designers to build the design system, plan the usability test, and create the brand visual guidelines and marketing material.")}
 
       <section class="study-section">
         <p class="study-eyebrow">02 / Goals and challenges</p>
@@ -248,11 +261,10 @@ window.caseStudyContent = {
         <p class="study-eyebrow">Overview</p>
         <h3>The cards were never the hard part.</h3>
         <p>I treated it as an operating problem, not a production one. My answer: written standards, AI-assisted execution, and people who stay accountable. This case follows one 82-game run: what the system delivered, where it failed, and what that means for scaling it.</p>
-        <div class="study-table-wrap"><table class="study-table">
-          <thead><tr><th>Direction</th><th>Systems</th><th>People</th></tr></thead>
-          <tbody><tr><td>Make quality a property of the process, not of an individual.</td><td>Shared components, testable rules, an operating manual and reusable AI skills.</td><td>AI executes. People own intent, exceptions and approval.</td></tr></tbody>
-        </table></div>
       </section>
+
+      ${leadershipLens("Make quality a property of the process, not of an individual.", "Shared components, testable rules, an operating manual and reusable AI skills.", "AI executes. People own intent, exceptions and approval.")}
+
 
       <section class="study-section">
         <p class="study-eyebrow">At a glance</p>
@@ -370,6 +382,7 @@ window.caseStudyContent = {
         <h3>Same idea, every placement.</h3>
         <p>Promotional and campaign work from 2023–2024: visual direction, retouching, composition, localized messaging, and execution across digital placements.</p>
       </section>
+      ${leadershipLens("I set the art direction: one campaign idea that keeps its hierarchy, mood and brand recognition in every placement.", "Flexible campaign systems that adapt one key visual across channels, languages and messages without starting over.", "I coached the team on image processing, typography and motion design.")}
 
       <section class="study-section">
         <p class="study-eyebrow">02 / Selected work</p>
